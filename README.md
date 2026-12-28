@@ -28,7 +28,3 @@ Make · Tally · Anthropic Claude · Gmail
 ## What a client version looks like
 
 Your intake form, your name on the signature, and the reply sent from your own business domain with proper sending setup (SPF, DKIM, DMARC) so it lands in the inbox, not spam. A named person samples the AI's replies weekly and tightens the wording when something reads wrong — the automation writes the emails; that person answers for what they say.
-
----
-
-Implemented from the Maker Zero curriculum by Nick Saraev. Built, tested, and documented by Roderick Adams.
